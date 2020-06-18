@@ -3,7 +3,7 @@
 ## Column Rules
 ### Data
  
-#   |  Group    |  Index in Group  |  Name                                            |  English Description
+   |  Group    |  Index in Group  |  Name                                            |  English Description
 ----|-----------|------------------|--------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 1   |  SYMBOLS  |  1               |  First_FW_Symbol_disagrees                       |  The first symbol from the symbol equence of a cell value is different from the first symbol in the pattern computed over all  symbol sequences of cell values in an adjacent context
 2   |           |  2               |  First_BW_Symbol_disagrees                       |  The first symbol from the reversed symbol equence of a cell value is different from the first symbol in the pattern computed over all reversed symbol sequences of cell values in an adjacent context
