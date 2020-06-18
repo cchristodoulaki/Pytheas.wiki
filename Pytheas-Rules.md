@@ -2,7 +2,7 @@
 
 ## Column Rules
 ### Data
- 
+```
    |  Group    |  Index in Group  |  Name                                            |  English Description
 ----|-----------|------------------|--------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 1   |  SYMBOLS  |  1               |  First_FW_Symbol_disagrees                       |  The first symbol from the symbol equence of a cell value is different from the first symbol in the pattern computed over all  symbol sequences of cell values in an adjacent context
@@ -28,7 +28,7 @@
 21  |           |  7               |  CHAR_COUNT_OVER_POINT9_MAX                      |  Cell length >190% of max cell length in context
 22  |           |  8               |  NON_NUMERIC_CHAR_COUNT_DIFFERS_FROM_CONSISTENT  |  Cell context values have a consistent character count, inconsistent with the cell value, and values are not numeric.
 
-
+```
 ### Not Data
 
 ## Line Rules
